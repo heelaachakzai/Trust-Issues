@@ -1,0 +1,13 @@
+model,threshold,total,status
+Vanilla logistic,0.5,61503,PASS
+Vanilla logistic,0.1472853461833553,61503,PASS
+Ridge balanced,0.5,61503,PASS
+Ridge balanced,0.6495958192045278,61503,PASS
+Lasso balanced,0.5,61503,PASS
+Lasso balanced,0.6157638700443667,61503,PASS
+Decision tree,0.5,61503,PASS
+Decision tree,0.6401888736652945,61503,PASS
+Random forest,0.5,61503,PASS
+Random forest,0.5248955593726469,61503,PASS
+Gradient boosting,0.5,61503,PASS
+Gradient boosting,0.1425219013442342,61503,PASS
